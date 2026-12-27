@@ -1,0 +1,73 @@
+/* body {
+  /* background: #f4f6f8 !important; */
+
+
+body{
+  font-family:system-ui, -apple-system , sans-serif ;
+  background: #f4f6f8 ;
+  color: #1f2937 ;
+  margin : 0;
+  padding: 24px;
+
+
+
+}
+
+.container{
+  max-width:520px ;
+  margin: 0 auto;
+}
+
+.subtittle{
+  color: #6b7280;
+  margin-top: -8px;
+  margin-bottom:20px ;
+}
+
+.card{
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0, 0.06);
+  margin-bottom:16px ;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+textarea{
+  font-family: monospace;
+  resize: vertical;
+}
+
+button {
+  background: 
+#2563eb;
+
+  max-width:220px ;
+  align-items: center;
+  justify-content: center;
+
+color:#fff ;
+border: none;
+cursor: pointer;
+font-weight:600;
+}
+
+.badge{
+  align-self: flex-start;
+  background: #e0e7ff;
+  color: #3730a3;
+  padding: 4px 10px;
+  border-radius:999px ;
+  font-size:12px ;
+  font-weight:600 ;
+}
+
+.summary{
+  white-space: pre-wrap;
+  font-family: inherit;
+  background: #f9fafb;
+  
+}
+.card button { align-self: center; min-width: 150px; }
