@@ -2,7 +2,7 @@ import React from 'react'
 import {useState} from "react"
 import "./App.css";
 
-const API_URL = import.meta.env.VITE_API_BASE_URL || "https://pari-ai-backend-3.onrender.com" ;
+const API_URL = import.meta.env.VITE_API_URL || "https://pari-ai-backend-3.onrender.com" ;
 // fetch('${API_URL}//api/v1/review')
 // .then((res) => res.json())
 // .then((data) => console.log(data));
@@ -27,13 +27,13 @@ const App = () => {
     setResult(null);
 
     try{
-      const res = await fetch(API_BASE + "/api/v1/review" , {
+      const res = await fetch(API_URL + "/api/v1/review" , {
         method : "POST",
         headers : {"Content-Type" : "application/json"},
       body: JSON.stringify({ input, language }),
       });
 
-      if(!res.ok) throw new Error('server returned ${res.status}');
+      if(!res.ok) throw new Error(`server returned ${res.status}`);
       const data = await res.json();
       setResult(data);
     }catch(err) {
