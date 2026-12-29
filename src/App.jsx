@@ -2,7 +2,10 @@ import React from 'react'
 import {useState} from "react"
 import "./App.css";
 
-const API_BASE = import.meta.env.VITE_API_URL 
+const API_URL = import.meta.env.VITE_API_BASE_URL || "https://pari-ai-backend-3.onrender.com" ;
+// fetch('${API_URL}//api/v1/review')
+// .then((res) => res.json())
+// .then((data) => console.log(data));
 
 const App = () => {
   const [language , setLanguage]= useState("java");
