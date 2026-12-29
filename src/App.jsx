@@ -23,17 +23,17 @@ const App = () => {
       return;
     }
     setLoading(true);
-    setError("");
+    setError(" ");
     setResult(null);
 
-    try{
+    try{ 
       const res = await fetch(API_URL + "/api/v1/review" , {
         method : "POST",
         headers : {"Content-Type" : "application/json"},
       body: JSON.stringify({ input, language }),
       });
 
-      if(!res.ok) throw new Error(`server returned ${res.status}`);
+      if(!res.ok) throw new Error("server returned ${res.status}");
       const data = await res.json();
       setResult(data);
     }catch(err) {
@@ -50,7 +50,7 @@ const App = () => {
       <p className = "subtittle"> SpringBoot + React.js | paste your uery for Instant feedback</p>
 
 
-      <form onSubmit= {handleAnalize} className = "card">
+      <form onSubmit= { handleAnalize} className = "card">
         <label>Language</label>
         <select value = {language} onChange={(e) => setLanguage(e.target.value)}>
           <option>Java</option>
@@ -77,7 +77,7 @@ const App = () => {
         <div className = "card result">
           <span className = "badge">{result.source}</span>
           <h3>Aalisis Summary</h3>
-          <pre className = "summary"> {result.summmary}</pre>
+          <pre className = "summary"> {result.summary}</pre>
           <h4 >Key Notes</h4>
 
           <ul>
